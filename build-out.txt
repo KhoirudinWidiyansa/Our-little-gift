@@ -1,0 +1,13 @@
+$ next build
+▲ Next.js 16.4.4 (Turbopack)
+✓ Running next.config.ts took 939ms
+- Cache Components enabled
+- Partial Prefetching enabled
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 21.7s
+  Running TypeScript ...
+  Finished TypeScript in 92s ...
+  Collecting page data using 7 workers ...
+⨯ Next.js build worker exited with code: 3221225794 and signal: null
+[ELIFECYCLE] Command failed with exit code -1073741502.

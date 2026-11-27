@@ -1,0 +1,150 @@
+{
+  "game_id": "MG-QUIZ-001",
+  "title": "How Well Do You Know Us?",
+  "description": "Kuis tentang perjalanan hubungan kalian. Seberapa baik kamu mengenal pasanganmu?",
+  "version": "1.0",
+  "reward": {
+    "type": "message",
+    "trigger": "on_complete",
+    "config": {
+      "perfect_score_message": "Kamu luar biasa! Kamu benar-benar mengenal aku. 💛",
+      "good_score_message": "Kamu tahu banyak tentang kita! Masih ada rahasia kecil yang perlu dijelajahi. 🌙",
+      "low_score_message": "Masih banyak hal seru yang belum kita ceritakan. Yuk ngobrol lebih banyak! ☁️",
+      "perfect_threshold": 0.9,
+      "good_threshold": 0.6
+    }
+  },
+  "questions": [
+    {
+      "id": "Q-001",
+      "text": "Di mana kita pertama kali bertemu?",
+      "type": "multiple_choice",
+      "hint": "Ingat-ingat lagi momen awal itu...",
+      "options": [
+        { "id": "A", "text": "[ Isi sesuai cerita kalian ]", "is_correct": true },
+        { "id": "B", "text": "[ Jawaban pengecoh 1 ]", "is_correct": false },
+        { "id": "C", "text": "[ Jawaban pengecoh 2 ]", "is_correct": false },
+        { "id": "D", "text": "[ Jawaban pengecoh 3 ]", "is_correct": false }
+      ],
+      "explanation": "Momen pertama bertemu adalah awal dari segalanya."
+    },
+    {
+      "id": "Q-002",
+      "text": "Apa makanan favorit pasanganmu?",
+      "type": "multiple_choice",
+      "hint": "Yang selalu dia pesan kalau makan bersama.",
+      "options": [
+        { "id": "A", "text": "[ Makanan favorit asli ]", "is_correct": true },
+        { "id": "B", "text": "[ Jawaban pengecoh 1 ]", "is_correct": false },
+        { "id": "C", "text": "[ Jawaban pengecoh 2 ]", "is_correct": false },
+        { "id": "D", "text": "[ Jawaban pengecoh 3 ]", "is_correct": false }
+      ],
+      "explanation": "Tahu makanan favorit pasangan = bentuk perhatian kecil yang berarti."
+    },
+    {
+      "id": "Q-003",
+      "text": "Tanggal berapa anniversary pertama kita?",
+      "type": "multiple_choice",
+      "hint": "Tanggal yang selalu kalian ingat.",
+      "options": [
+        { "id": "A", "text": "[ Tanggal anniversary asli ]", "is_correct": true },
+        { "id": "B", "text": "[ Tanggal pengecoh 1 ]", "is_correct": false },
+        { "id": "C", "text": "[ Tanggal pengecoh 2 ]", "is_correct": false },
+        { "id": "D", "text": "[ Tanggal pengecoh 3 ]", "is_correct": false }
+      ],
+      "explanation": "Tanggal istimewa yang jadi awal perjalanan bersama."
+    },
+    {
+      "id": "Q-004",
+      "text": "Apa film favorit pasanganmu?",
+      "type": "multiple_choice",
+      "hint": "Yang dia minta tonton ulang berkali-kali.",
+      "options": [
+        { "id": "A", "text": "[ Film favorit asli ]", "is_correct": true },
+        { "id": "B", "text": "[ Jawaban pengecoh 1 ]", "is_correct": false },
+        { "id": "C", "text": "[ Jawaban pengecoh 2 ]", "is_correct": false },
+        { "id": "D", "text": "[ Jawaban pengecoh 3 ]", "is_correct": false }
+      ],
+      "explanation": "Film favorit sering mencerminkan sisi dalam seseorang."
+    },
+    {
+      "id": "Q-005",
+      "text": "Ke mana date pertama kita?",
+      "type": "multiple_choice",
+      "hint": "Tempat yang selalu kalian ingat.",
+      "options": [
+        { "id": "A", "text": "[ Tempat date pertama asli ]", "is_correct": true },
+        { "id": "B", "text": "[ Jawaban pengecoh 1 ]", "is_correct": false },
+        { "id": "C", "text": "[ Jawaban pengecoh 2 ]", "is_correct": false },
+        { "id": "D", "text": "[ Jawaban pengecoh 3 ]", "is_correct": false }
+      ],
+      "explanation": "Date pertama selalu punya tempat spesial dalam cerita."
+    },
+    {
+      "id": "Q-006",
+      "text": "Apa hobi pasanganmu yang paling dia suka?",
+      "type": "multiple_choice",
+      "hint": "Yang bikin dia lupa waktu.",
+      "options": [
+        { "id": "A", "text": "[ Hobi asli ]", "is_correct": true },
+        { "id": "B", "text": "[ Jawaban pengecoh 1 ]", "is_correct": false },
+        { "id": "C", "text": "[ Jawaban pengecoh 2 ]", "is_correct": false },
+        { "id": "D", "text": "[ Jawaban pengecoh 3 ]", "is_correct": false }
+      ],
+      "explanation": "Mengenal hobi pasangan adalah cara menghargai dunianya."
+    },
+    {
+      "id": "Q-007",
+      "text": "Lagu apa yang sering jadi 'lagu kita'?",
+      "type": "multiple_choice",
+      "hint": "Yang langsung mengingatkan satu sama lain.",
+      "options": [
+        { "id": "A", "text": "[ Lagu asli ]", "is_correct": true },
+        { "id": "B", "text": "[ Jawaban pengecoh 1 ]", "is_correct": false },
+        { "id": "C", "text": "[ Jawaban pengecoh 2 ]", "is_correct": false },
+        { "id": "D", "text": "[ Jawaban pengecoh 3 ]", "is_correct": false }
+      ],
+      "explanation": "Musik punya cara menyimpan kenangan yang tidak ada duanya."
+    },
+    {
+      "id": "Q-008",
+      "text": "Di mana tempat favorit kita untuk habiskan waktu bersama?",
+      "type": "multiple_choice",
+      "hint": "Tempat yang selalu kalian kembali.",
+      "options": [
+        { "id": "A", "text": "[ Tempat favorit asli ]", "is_correct": true },
+        { "id": "B", "text": "[ Jawaban pengecoh 1 ]", "is_correct": false },
+        { "id": "C", "text": "[ Jawaban pengecoh 2 ]", "is_correct": false },
+        { "id": "D", "text": "[ Jawaban pengecoh 3 ]", "is_correct": false }
+      ],
+      "explanation": "Tempat favorit bersama jadi 'rumah' dalam perjalanan."
+    },
+    {
+      "id": "Q-009",
+      "text": "Apa hal kecil yang selalu dilakukan pasanganmu ketika nervous?",
+      "type": "multiple_choice",
+      "hint": "Kebiasaan kecil yang kamu perhatikan.",
+      "options": [
+        { "id": "A", "text": "[ Kebiasaan asli ]", "is_correct": true },
+        { "id": "B", "text": "[ Jawaban pengecoh 1 ]", "is_correct": false },
+        { "id": "C", "text": "[ Jawaban pengecoh 2 ]", "is_correct": false },
+        { "id": "D", "text": "[ Jawaban pengecoh 3 ]", "is_correct": false }
+      ],
+      "explanation": "Memperhatikan kebiasaan kecil adalah tanda cinta yang dalam."
+    },
+    {
+      "id": "Q-010",
+      "text": "Apa impian besar pasanganmu yang paling dia ceritakan?",
+      "type": "multiple_choice",
+      "hint": "Yang matanya langsung berbinar saat cerita.",
+      "options": [
+        { "id": "A", "text": "[ Impian asli ]", "is_correct": true },
+        { "id": "B", "text": "[ Jawaban pengecoh 1 ]", "is_correct": false },
+        { "id": "C", "text": "[ Jawaban pengecoh 2 ]", "is_correct": false },
+        { "id": "D", "text": "[ Jawaban pengecoh 3 ]", "is_correct": false }
+      ],
+      "explanation": "Mengenal impian pasangan berarti kamu mengenal hatinya."
+    }
+  ],
+  "_note": "Ganti semua value [ ... ] dengan jawaban nyata sesuai cerita hubungan kalian. Bisa tambah/kurangi pertanyaan sesuai kebutuhan. Format ini dibaca oleh QuizEngine.tsx."
+}

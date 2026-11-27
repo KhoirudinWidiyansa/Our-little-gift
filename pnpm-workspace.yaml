@@ -1,0 +1,6 @@
+allowBuilds:
+  sharp: false
+  unrs-resolver: false
+# AR.js memiliki subdependensi git (three-bmfont-text) yang diblokir default.
+# Diizinkan khusus agar @ar-js-org/ar.js bisa dipasang.
+blockExoticSubdeps: false
